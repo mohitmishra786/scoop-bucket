@@ -13,6 +13,7 @@ scoop bucket add mohitmishra786 https://github.com/mohitmishra786/scoop-bucket
 | Name | Description | Install |
 |------|-------------|---------|
 | [agentop](https://github.com/mohitmishra786/agentop) | Terminal dashboard for AI coding assistant sessions | `scoop install mohitmishra786/agentop` |
+| [distrolab](https://github.com/mohitmishra786/distrolab) | Build and run a program on several Linux distributions | `scoop install mohitmishra786/distrolab` |
 
 ## Usage
 
